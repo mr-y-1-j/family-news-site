@@ -1,8 +1,8 @@
-# 🏡 Family Portal 12/09
+# 🏡 Family Portal 12/10
 
 <div style="display: flex; gap: 10px; font-weight: bold; background: #f0f0f0; padding: 10px; border-radius: 5px;">
-  <span>⛅ 広島: くもり</span>
-  <span>📈 日経: 59,338円 | USD: 161.10円</span>
+  <span>⛅ 広島: 雨</span>
+  <span>📈 日経: 59,814円 | USD: 161.07円</span>
 </div>
 
 
@@ -50,15 +50,15 @@ function drawOmikuji() {
       <text x="50" y="85" font-size="10" text-anchor="middle" font-weight="bold">6</text>
       <text x="20" y="54" font-size="10" text-anchor="middle" font-weight="bold">9</text>
       
-      <line x1="50" y1="50" x2="50" y2="25" stroke="#e74c3c" stroke-width="4" stroke-linecap="round" transform="rotate(65.0 50 50)" />
-      <line x1="50" y1="50" x2="50" y2="15" stroke="#2c3e50" stroke-width="2" stroke-linecap="round" transform="rotate(60 50 50)" />
+      <line x1="50" y1="50" x2="50" y2="25" stroke="#e74c3c" stroke-width="4" stroke-linecap="round" transform="rotate(175.0 50 50)" />
+      <line x1="50" y1="50" x2="50" y2="15" stroke="#2c3e50" stroke-width="2" stroke-linecap="round" transform="rotate(300 50 50)" />
       <circle cx="50" cy="50" r="3" fill="#333" />
     </svg>
     
       <br><br>
       <details>
         <summary style="cursor: pointer; background: #1abc9c; color: white; padding: 8px 15px; border-radius: 20px; display: inline-block;">こたえをみる</summary>
-        <p style="font-size: 24px; font-weight: bold; color: #2c3e50; margin-top: 10px;">2じ 10ふん</p>
+        <p style="font-size: 24px; font-weight: bold; color: #2c3e50; margin-top: 10px;">5じ 50ふん</p>
       </details>
     </div>
     </div>
@@ -69,37 +69,37 @@ function drawOmikuji() {
 
 ## 📰 詳しく見る
 <details><summary>🍁 広島のニュース</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9IVmhMZDZFX0xBR1VoU19BN2RWXzNoeVhIX1pucWFNNFItcVVUZ3BjbXl0cHJBUlVyV21YQ2V2UWQyRTVTOHlRdVJKamJISmFuNlR1ZHVfcWFhRkQtNks1eE9mRll6RnNFVTVtZnFlNlNqbm1aVWlybks5VEY5SDA?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島市の歯科医院で発砲、2人死亡 1人が院長撃ち自殺か 「撃たれた」と通報・県警（時事通信） - Yahoo!ニュース</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE16cFFkUEdweHlybzRlVlJWeXJUcDRYb0lZRXhVLTdIWi1FR0o1Wl92dWZvS0Z0LUMtdVNrTXhFWmZWeU5jUVRlbndBNVpOZy10c0JqS3QzRklUajFuYmVHTFhrUTNUakRxNlBURVFvVGJyQ2pnVXc?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">「拳銃で撃たれた」…歯科医院で発砲か、男性2人死亡 拳銃のような物を押収 広島 - 産経ニュース</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE42eGh6R0ZaZ21qR1Z1SHNtRVBlVVRWUy1aTlkxeGdiNjZCMEIyWjlicVVRSGxKcklRRHFsNXRnTHdLMWFHU0kwcUo0cHg5cUEzdXZOS0dDZ1JQTkVCRFRv?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島 安佐南区 歯科医院で「拳銃で撃たれた」と通報 2人死亡 - NHKニュース</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFA3VW96djhZOG1GWGxnM1NDaldGS1pEWXRrWHZ6NEFWMkJBNWVfazE1VkY0WUZBelFtYnFZX0Zic3NYS29ySnVDMnRkZEN0enRELUJOWUR4VTZQRXdUbFlsWlBRc3EtSFJ4TEYxb295c2rSAXhBVV95cUxNcUZ6dEFpNFNKR1d1TFFuNmp4bjRFVGw5TkduSjBYUDEyWXIxbmtjZjIxUmM5a3lRWkctSnhCYlFZWVhUdXc1SnVpeXA3bmRkbXZHZTlEbkFTb3A0ZEM4ZEgwVnJscU9ocmxnSnJSaHIxWGpLc0djeDM?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">【現役ドラフト】広島の指名対象選手一覧　９日開催 - 日刊スポーツ</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBDWDdHV25IdlpaeGhsVGVSb29vZFpIVG1qVGNYNTRaaTJ0UUxyRWQ3eEFNaGpuckNkbDhPWTJteXY4NlNxQkZOal85Smh6R1JLTlBDUWtqLTJwT3Roc1hrOTR0VElXdkxYUVNobkE4MzY2YV93aWNxNWs0ZUZRa3M?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">【現役ドラフト】広島は辰見鴻之介、鈴木健矢ら 過去の獲得＆放出一覧（日刊スポーツ） - Yahoo!ニュース</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE83ek5Tb0dpekRlME5hZ1hvc2o1UVBLX1g1Y01ZTE9CSWxwTlg2V2p4UkRtMXJLNXFlRlcySVlsTkNyWlJ2RTkyMHhBTm5EOEs4eWhPT3lDRzhmLU92eTI0S0FYTmJGRkZoSl9YSDNhdFQ3T0hHMkYtcS1xV05rZVE?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">【ピューマが引っ越し】子ども2頭が広島県と愛媛県の動物園へ出発 岩手・盛岡市動物公園ZOOMO（2026年12月10日掲載） - 日テレNEWS NNN</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nVGd3WWJjMFJLckFBOHZtUUVkdlRCQTJXcUl3VlVGY0Z2V2pKbnhZajFMMjB6d0VnMVdGV3UxQ3cwRTZtc1Y2WkZKNjBxMUE3bHVHeTR6c1ZRazVMTklDbzlwazY?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">【寒気南下】来週山地で雪の可能性 師走並の寒さ 体調管理に注意（広島天気） - TBS NEWS DIG</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9lTVZrNHVSQ1ZuWkhlWEhsMXZpQTN2dWFmY1pmck81SnZyTXR5WW8tVjFvWFdGVUI1aFlIY2g4MWdNUzk0SnBWSWhqTkRGdFBodUFIby1FckhGOGdRa0tuV203TklFLVFSY0Z2cXFoUFI4UWpiYlZNZGhnVVEyeFk?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">振り込みによる被害がいまだ主流 大金動く時期を前に郵便局で振り込め詐欺の防止訓練 広島（テレビ新広島） - Yahoo!ニュース</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE93ZnQ3eUtBYkhfZ2JLQTBkbFNsM2NuazZPY0tmYXFqbWFQVVUzN1JzUGpLeUZobEo5d3FfOTYzWEFTMWY2ZlRsREhfbndhOHRreDNra1JRbG9nVzd3YXBmVVBEYkQ2UEhRUlM1ajFreXQ1U2lnM2ZMNjN2RjBpUWM?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">【速報】死亡した２人の身元判明 歯科医院の男性医師（67）と韓国籍の男（85） 歯科医院の発砲事件 広島（テレビ新広島） - Yahoo!ニュース</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xd2Y2NVVKMDlWN2JxSVp6Q0ttNzM3LUlOSTB0NVg2MXdhaTZ5WXEwZlVPQnFJM3BfQ3hnNFA1X2VvQVJPNlJsTHNSX2V0bkRGbjNFVXlqVHctOHhUdVpOQlVxMHFrR2c?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島の歯科医院発砲事件、治療めぐってトラブルか 男は予約せず来院 [広島県] - 朝日新聞</a></li>
 </ul>
 </details>
 <details><summary>💰 経済・ビジネス</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605591?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">羽田など複数空港でシステム障害</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605570?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">浜岡原発データ不正「最も深刻」</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605584?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">三井住友信託銀 5年ルール廃止へ</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605524?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">しゃぶ葉 カニ食べ放題を巡り謝罪</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605555?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">江東区に巨大DC計画 住民ら不安</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605653?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">米FRBが0.25%利上げ 今年2回目</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605705?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">積水ハウス 9年ぶりに社長交代へ</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605697?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">国家公務員にボーナス 平均78万円</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605690?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">スギ薬局の課長が死亡 労災認定</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605746?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">くら寿司純利益 前年度から49%減</a></li>
 </ul>
 </details>
 <details><summary>💻 テクノロジー</summary><ul style="list-style-type: none; padding: 0;">
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605736?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">国民民主HP 攻撃受け閲覧できず</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605617?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">Claudeで暗号解読手法開発 禁止</a></li>
 <li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605564?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">Google 画像生成AIの新モデル発表</a></li>
 <li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605537?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">5秒で声盗まれ悪用 音声詐欺脅威</a></li>
 <li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605571?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">テレビ専用インスタ 日本でも提供</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605526?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">PASMO Androidへの移行機能停止</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605517?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">新潟県の婚活システム 情報漏えい</a></li>
 </ul>
 </details>
 <details><summary>🚨 国内・社会</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605579?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">皇室典範 元宮内庁研究職の見解</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605543?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">消費減税 与党「逆転可決」の構え</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605521?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">関文科相側 寄付金巡り記載不一致</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605539?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">「65歳から高齢者」見直し提起へ</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605541?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">都税収5千億円程度を地方に配分案</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605657?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">安保関連費「GDP比3%」の方針</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605678?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">拘束記者の母「とてもショック」</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605679?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">足利事件で無罪 菅家利和さん死去</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605681?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">連合会長 立憲系の再結集に期待</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605720?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">犯罪被害給付金 性差解消し増額へ</a></li>
 </ul>
 </details>
 
 ---
-<p style="text-align: right; color: #888; font-size: 0.8em;">Updated: 15:15</p>
+<p style="text-align: right; color: #888; font-size: 0.8em;">Updated: 19:01</p>
