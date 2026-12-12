@@ -1,8 +1,8 @@
-# 🏡 Family Portal 12/11
+# 🏡 Family Portal 12/12
 
 <div style="display: flex; gap: 10px; font-weight: bold; background: #f0f0f0; padding: 10px; border-radius: 5px;">
-  <span>⛅ 広島: くもり</span>
-  <span>📈 日経: 57,565円 | USD: 161.25円</span>
+  <span>⛅ 広島: 晴れ</span>
+  <span>📈 日経: 57,565円 | USD: 161.56円</span>
 </div>
 
 
@@ -50,15 +50,15 @@ function drawOmikuji() {
       <text x="50" y="85" font-size="10" text-anchor="middle" font-weight="bold">6</text>
       <text x="20" y="54" font-size="10" text-anchor="middle" font-weight="bold">9</text>
       
-      <line x1="50" y1="50" x2="50" y2="25" stroke="#e74c3c" stroke-width="4" stroke-linecap="round" transform="rotate(210.0 50 50)" />
-      <line x1="50" y1="50" x2="50" y2="15" stroke="#2c3e50" stroke-width="2" stroke-linecap="round" transform="rotate(0 50 50)" />
+      <line x1="50" y1="50" x2="50" y2="25" stroke="#e74c3c" stroke-width="4" stroke-linecap="round" transform="rotate(272.5 50 50)" />
+      <line x1="50" y1="50" x2="50" y2="15" stroke="#2c3e50" stroke-width="2" stroke-linecap="round" transform="rotate(30 50 50)" />
       <circle cx="50" cy="50" r="3" fill="#333" />
     </svg>
     
       <br><br>
       <details>
         <summary style="cursor: pointer; background: #1abc9c; color: white; padding: 8px 15px; border-radius: 20px; display: inline-block;">こたえをみる</summary>
-        <p style="font-size: 24px; font-weight: bold; color: #2c3e50; margin-top: 10px;">7じ 0ふん</p>
+        <p style="font-size: 24px; font-weight: bold; color: #2c3e50; margin-top: 10px;">9じ 5ふん</p>
       </details>
     </div>
     </div>
@@ -69,37 +69,37 @@ function drawOmikuji() {
 
 ## 📰 詳しく見る
 <details><summary>🍁 広島のニュース</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ERWtyeDdjaDhMVlpfVEU2d01ZVUY4VXM3dFJEbzZ6eEJ0bDJUd0xfUUNsaEFPN2h0aU05ZEtVb0pONzBmUzJ4WkktMmRJX2xtY0w0?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">挑戦の連鎖はいかにして生まれたか─広島が仕掛けるエコシステムの現在地 - IT Leaders</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mSGF0cFlDQUxqaENYMTVJaDM5UWhoeGhTa0tCcmtIbVVLVDlWcmdFQ2wycXNiZUtjT2RfSG1pOU4zeWlOMDJiOTdSZ1hlOElDbGNDdm80UQ?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">放射線影響研究所＝11日午後、広島市 - 放影研、研究棟内部を公開 移転前最後、実験室など - 写真・画像(1/2) - 西日本新聞me</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5JamJwNzhqN0ExMV9jelFIT2RNbEo5eEMxU0F0MlZFMkh4Z1FTV1VWZFY0N2VyMk02aUtNNGZYR1FzaUdJT2FVYnduR3M2aW1wRExUZVZieDNfYlRncWtqeDdVZFd2dFVxRWRoYkpIWHZHaGlxcWNNb1ZuWVktSTg?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島の歯科医院での発砲事件、治療を巡りトラブルか…予約せず来院しやり取り（読売新聞オンライン） - Yahoo!ニュース</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE53RG1iWFRpVkE1VjlKMmVFcTRHREttVFJsOHZvUjFNbENsaHpncUtLNEF5T2JPMUtIdWFjSldjMXlGdHZwWWpLdHdCUGZqVEQ0UkhvOEQxU09BVWtoOVl2SUZrU2JQSnE1ekZNUnZVX3hYaG90bTFn?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">やり取りの声徐々に大きくなり、発砲音で駆けつけると容疑者が…広島歯科医院2人死亡事件 - 読売新聞</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5rbTRKWkZHV2JlTjExSV8tQzY0aFA0b0xWb0VjYXdxNmh4OEFrLTRETTdORkRWVHFKUDQ0ZVVLdGw4dDlabGg1MGNRNkxRak9mVVlMYl8yR2haVEtwYnhGRV9udlg5WHVlX29TRk1vUTE3a21DVVlxSGFKZjVyaGs?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">【続報】広島市安佐南区・歯科医院銃撃事件 着衣に拳銃を隠して来院か（2026年12月11日掲載） - 日テレNEWS NNN</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oVXZ2Ql80RDMxZGVIRE9acGRUaXdkbFN6UFdFa0Y4N3F5NDdXU0xSaHdTSEpUNmh6MU45MlNRM0VnanZqMzFqMnExZEduMGRzVnE0VXpsOGJTQQ?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">【続報・火事】「初期消火に失敗した」と通報 広島市安佐北区口田南で平屋全焼【動画あり】 - 中国新聞デジタル</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNSExtN1YtMDlaLTRJcEl2dzhGMnM5Nko2Yjh2N056RHF2bVc0a1YzMTJEeXNUQk5NaDlNclFheWtqaC0xeFpONDFZN2N1QWpIWU9uUlpHSi15T0kyd3AyYXluSml6dkh1SUY1QlVMbDBia01BaHZiUmNlQnlub2c2bHZObEtERlU?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">【続報】広島市安佐北区で住宅火災 「火が噴出している」現在消火活動中（2026年12月10日掲載） - 日テレNEWS NNN</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE41ZVJMbGhNZUo0RXBmbVdfN3VFSE4zbGRKUHYybm45LUZIQjRDOThRaHlnaVc0eUZnVFE5TWJNUjFIVHNpTXh5NGZWRlItNlJXV2ZkYllZUDJfd2dLcnZYbExlNHRVRFF2cl9DYW8zVmI0ZXh3M0FseHdIeW1ZNHc?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島・森下のFA人的補償は…ソフトバンクのプロテクトリストを徹底予想 投手の“プロテクト漏れ”は？（ベースボールチャンネル） - Yahoo!ニュース</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ya3U0RW1zQzdQRGJaeE1wUng1dGdJV1FTNURaNTByTlZPRmtKUlBpMjQ4WmJ6R1VEZnNwVWJ0THVUTmt6SnQ4YXNnOHg5RC1TM3RhTmFNOVBGU2ExbnBB?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島からFAのソフトバンク森下暢仁が入団会見 「福岡には…」と明かした移籍の決め手 - 西スポWEB OTTO!</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xX0k1SkI3WnRlWHRWSURxcWhNWUtRSTljTGxwUU9BWmJWbUNNeDlLSnNlMjg1MDRFeERveXNsVTlzZG1xU2ZSTng0dmw3MFZta21aX0R2WQ?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">森下暢仁「チームのピースに」 - 広島経済新聞</a></li>
 </ul>
 </details>
 <details><summary>💰 経済・ビジネス</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605864?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">楽天証券 漏洩で見舞金2000円相当</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605883?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">楽天証券の情報流出 集団訴訟へ</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605874?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">東京インテリア 取適法違反で勧告</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605784?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">就活前倒しへ 選考3月、内定7月に</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605852?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">大量の懸賞品が未発送 講談社謝罪</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6606003?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">賃上げでも生活苦 見えない負担</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605951?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">旅行業の倒産 前年の1.4倍に増加</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605934?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">減税控え 食品値上げ前倒しの動き</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605976?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">楽天証券 露呈した事後対応の不備</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605993?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">箱根駅伝シューズ競争 ミズノ逆襲</a></li>
 </ul>
 </details>
 <details><summary>💻 テクノロジー</summary><ul style="list-style-type: none; padding: 0;">
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6606001?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">若者8割生成AI利用「大事な存在」</a></li>
 <li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605861?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">路上プロポーズ映り 世界から祝福</a></li>
 <li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605806?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">楽天証券 情報最大163万件漏えい</a></li>
 <li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605808?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">MS製品脆弱性 政府更新呼びかけ</a></li>
 <li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605773?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">SNS発達 芸能界「禊」働きにくく</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605772?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">全銀協 借り入れ情報など流出か</a></li>
 </ul>
 </details>
 <details><summary>🚨 国内・社会</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605882?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">消費減税法案 参院特別委で否決</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605871?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">13-14日 九州など警報級大雨恐れ</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605778?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">安保関連費5年総額80兆円超 調整</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605845?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">私的訓練 小泉防衛相「強い怒り」</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605879?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">東大「国際卓越研究大」に落選</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605974?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">13日～14日 太平洋側で大雨の恐れ</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605950?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">高市内閣の若者支持急落 JNN調査</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605916?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">臨時国会 参院自民の力不足あらわ</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605913?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">政治優先の防衛費増額 対米配慮</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6605897?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">5年間の防衛費66兆3000億円 首相</a></li>
 </ul>
 </details>
 
 ---
-<p style="text-align: right; color: #888; font-size: 0.8em;">Updated: 20:13</p>
+<p style="text-align: right; color: #888; font-size: 0.8em;">Updated: 20:33</p>
