@@ -1,8 +1,8 @@
-# 🏡 Family Portal 12/23
+# 🏡 Family Portal 12/24
 
 <div style="display: flex; gap: 10px; font-weight: bold; background: #f0f0f0; padding: 10px; border-radius: 5px;">
-  <span>⛅ 広島: くもり</span>
-  <span>📈 日経: 60,460円 | USD: 161.67円</span>
+  <span>⛅ 広島: 晴れ</span>
+  <span>📈 日経: 60,618円 | USD: 161.74円</span>
 </div>
 
 
@@ -50,7 +50,7 @@ function drawOmikuji() {
       <text x="50" y="85" font-size="10" text-anchor="middle" font-weight="bold">6</text>
       <text x="20" y="54" font-size="10" text-anchor="middle" font-weight="bold">9</text>
       
-      <line x1="50" y1="50" x2="50" y2="25" stroke="#e74c3c" stroke-width="4" stroke-linecap="round" transform="rotate(49.99999999999999 50 50)" />
+      <line x1="50" y1="50" x2="50" y2="25" stroke="#e74c3c" stroke-width="4" stroke-linecap="round" transform="rotate(170.0 50 50)" />
       <line x1="50" y1="50" x2="50" y2="15" stroke="#2c3e50" stroke-width="2" stroke-linecap="round" transform="rotate(240 50 50)" />
       <circle cx="50" cy="50" r="3" fill="#333" />
     </svg>
@@ -58,7 +58,7 @@ function drawOmikuji() {
       <br><br>
       <details>
         <summary style="cursor: pointer; background: #1abc9c; color: white; padding: 8px 15px; border-radius: 20px; display: inline-block;">こたえをみる</summary>
-        <p style="font-size: 24px; font-weight: bold; color: #2c3e50; margin-top: 10px;">1じ 40ふん</p>
+        <p style="font-size: 24px; font-weight: bold; color: #2c3e50; margin-top: 10px;">5じ 40ふん</p>
       </details>
     </div>
     </div>
@@ -69,37 +69,32 @@ function drawOmikuji() {
 
 ## 📰 詳しく見る
 <details><summary>🍁 広島のニュース</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWNkgxd1ZrQkNHVi1tQjhhY19XbmFneUNaYXdvbzViYUFLTUJONDdQeG9yMXh6WUszT25jUkNjbS1pc0Z1Y184N0ExWmQ2Vk9wNG53RTZmMEZiRG0tMXBQR3hMdzk3WjRw?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">日向坂46 髙橋未来虹さん 広島の備後神楽に出会う - NHK</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1sb1p6TVRTblAyV1VQekM0OUpFVFV0VHdhLUNhRzFFRkprbWw0b3Uxc1c1eHhWYnlPRnVXWGVEUVYyMlZfOTVVRGlOYnJIOWdXUHJacGdEb0xOM0swcHdVUXpKUWhVMkxJQmc5bEUycXRsTHV6UEI1NEtpLVpGTGc?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">クリスマスツリーの飾り、よく見ると金色さなぎ 広島のこんちゅう館（朝日新聞） - Yahoo!ニュース</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4NmM1dXFMNG9ZTi0xTmxVdGhWQi05WjF0dHFjdkp4TEtrc2N0RGFsWFo3d3ZYZk9KYktBeUROWVROQVZtdUw3ZmJ4cWhPUQ?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">【西広島バイパス】工事本格化から１年 渋滞３．３キロと当初予測の９キロを大幅に下回る 引き続き「迂回路の利用」を 【広島発】 - FNNプライムオンライン</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QeUtXSUM1ejN4Z3VERURIRm9NYjJIM01UT0ZCVVh5M3kxLW92dXM4cG1uYlZNNEFuQ0ZyMnpLdmg1ck9seVN3ZDl4RmhsVm96dHVlMEIyMEZUdw?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">水辺のカフェ改修、建築学ぶ大学生が協力 広島市中区の京橋川沿いで工事 - 中国新聞デジタル</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE0wSm4wMjFWRmN0U0F0R0xQTTRPaFl6bUJzdkNMT1d1cVpKSG1IM2ZEUXc2cnJMaHdlMnVPYWJGVzg4eWZNc3pKX3BtOHhhRjRnNWYwYVhrUjkwTnA0dzBjNllQd0xqTUZQUTFlLVBKWVR4TmZMZG5sSzJTM2FUVXc?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">防犯カメラがとらえた事件の一部始終 広島市の宝石店で男がネックレスなど約630万円相当盗み逃走 近くで別の窃盗被害も 警察が関連性を捜査 - Yahoo!ニュース</a></li>
 </ul>
 </details>
 <details><summary>💰 経済・ビジネス</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607278?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">京成押上線で脱線事故 けが人複数</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607251?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">岩手の日テレ系フジ系 経営統合へ</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607255?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">野村不動産が所得隠し 追徴課税</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607258?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">S&P エヌビディアを1段階格下げ</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607229?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">ソニーグループの本社ビル 売却へ</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607362?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">トヨタと日産 提携交渉を開始へ</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607374?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">JR西 全エリアで運賃を値上げへ</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607399?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">岩手の民放2社が経営統合 狙いは</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607358?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">楽天証券の漏えい 顧客5人が提訴</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607341?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">セブン社長 地域別価格の導入検討</a></li>
 </ul>
 </details>
 <details><summary>💻 テクノロジー</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607216?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">全番組ネット配信案 地方局の困惑</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607163?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">マイナポータルに不正アクセス</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607084?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">マイナポータル障害 一部申請停止</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607141?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">Claude新モデルに利用制限 批判</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607091?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">三井住友銀 古いiOSのアプリ停止</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607379?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">Apple天気予報は無許可か 気象庁</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607376?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">KFC 最大1745万人分の情報流出か</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607348?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">半年で10kg減に成功 AI活用のコツ</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607320?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">AIが自発的に「娘」作成 記者解説</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607296?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">AI玩具が危険回答 米で販売規制も</a></li>
 </ul>
 </details>
 <details><summary>🚨 国内・社会</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607253?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">生活扶助基準額 11.1%引き上げへ</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607238?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">関文科相の交代論 政権内で再浮上</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607183?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">防衛相「3通で想像つきますか」</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607220?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">隊員死亡 なぜ大臣に重大性届かず</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607266?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">衆院の定数削減法案 熟議に乏しく</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607410?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">失効免許の流用 33道府県警で確認</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607403?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">衆院定数削減 野党の懸念置き去り</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607363?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">定数削減法案 参院で可決し成立</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607386?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">陸尉死亡 報告遅れに首相が苦言</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607378?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">臨時国会 政府提出法案が全て成立</a></li>
 </ul>
 </details>
 
 ---
-<p style="text-align: right; color: #888; font-size: 0.8em;">Updated: 10:51</p>
+<p style="text-align: right; color: #888; font-size: 0.8em;">Updated: 11:01</p>
