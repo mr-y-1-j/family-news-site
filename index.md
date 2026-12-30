@@ -1,8 +1,8 @@
-# 🏡 Family Portal 12/29
+# 🏡 Family Portal 12/30
 
 <div style="display: flex; gap: 10px; font-weight: bold; background: #f0f0f0; padding: 10px; border-radius: 5px;">
-  <span>⛅ 広島: くもり</span>
-  <span>📈 日経: 60,449円 | USD: 162.71円</span>
+  <span>⛅ 広島: 晴れ</span>
+  <span>📈 日経: 61,058円 | USD: 162.71円</span>
 </div>
 
 
@@ -50,15 +50,15 @@ function drawOmikuji() {
       <text x="50" y="85" font-size="10" text-anchor="middle" font-weight="bold">6</text>
       <text x="20" y="54" font-size="10" text-anchor="middle" font-weight="bold">9</text>
       
-      <line x1="50" y1="50" x2="50" y2="25" stroke="#e74c3c" stroke-width="4" stroke-linecap="round" transform="rotate(75.0 50 50)" />
-      <line x1="50" y1="50" x2="50" y2="15" stroke="#2c3e50" stroke-width="2" stroke-linecap="round" transform="rotate(180 50 50)" />
+      <line x1="50" y1="50" x2="50" y2="25" stroke="#e74c3c" stroke-width="4" stroke-linecap="round" transform="rotate(127.5 50 50)" />
+      <line x1="50" y1="50" x2="50" y2="15" stroke="#2c3e50" stroke-width="2" stroke-linecap="round" transform="rotate(90 50 50)" />
       <circle cx="50" cy="50" r="3" fill="#333" />
     </svg>
     
       <br><br>
       <details>
         <summary style="cursor: pointer; background: #1abc9c; color: white; padding: 8px 15px; border-radius: 20px; display: inline-block;">こたえをみる</summary>
-        <p style="font-size: 24px; font-weight: bold; color: #2c3e50; margin-top: 10px;">2じ 30ふん</p>
+        <p style="font-size: 24px; font-weight: bold; color: #2c3e50; margin-top: 10px;">4じ 15ふん</p>
       </details>
     </div>
     </div>
@@ -69,37 +69,37 @@ function drawOmikuji() {
 
 ## 📰 詳しく見る
 <details><summary>🍁 広島のニュース</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNR2dNVWpFX0NiZG91eHBrSkJfcmpfYXVwX2VFaHM5TFV1b2FSRzdHQV9mRlhHVVZ4RkQzY0xRRlFpaTRTbWRoeDV1dFVCLUsxMWswNXdJblFFbEh6OXp4SU8yUVJZdGxUc1g5MmlrcF9iX3pzbWppc0ItZUZJb3JMSTJGT2lTdXc?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">年末年始の帰省ラッシュがピーク JR広島駅は朝から混雑（2026年12月28日掲載） - 日テレNEWS NNN</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5OR3BtLXpISWZfb1dVOGlxR3dOcmxPYTZUU3dmNkE1eGptOG5QRTNZYW1lblJ2bjUwMXlycjNkejBHNjQyV1JsNHRTMEdreTlyeTRYcHRvellrRzZzcnFrSTNqMEFLRi13Mjh6RlJtc3FxY3IyWVVaT3ZmYllXYXM?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">JR広島駅 帰省ラッシュピークに 下りの新幹線30日も混雑続く（HOME広島ホームテレビ） - Yahoo!ニュース</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfY3hFX0hmMmhfYnFINU9wa1RwSTZTS08wUUNnZnRkVzVzOFJwUkpDc25taWNXMl9HX0ZVeGd2SWlNa3o3Zi1PQVRTRFA0Zw?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">年末年始の帰省ラッシュがピーク 広島駅 - FNNプライムオンライン</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1MWpITjlibWEtZF9GT0hZU1Bnei0zelZjNE9qTi1EYU5hdUhMRGllamlHQmtpVnhOTzNuUmpWYUJ2Y2gzd3RLMUlKeXhQUWE4SXRoOEkwMGM2UQ?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島県内の官公庁で仕事納め - 中国新聞デジタル</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1fSVNPTEx5NUNIdmQ3OUtwNy1BQkRfZEF0MEppcE82ZlB3WHZFVnJFODdPLVUwRkgxRExGWENycmFHaXBLUVIyVHowSGR3Nm9jOTRUa0VQRkpReURnakJuaExDX0lmeWZjQ1pCWVhCUzFlOUdNUnR6dkpxZ3hoMU0?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島県庁でも職員らが大掃除 ２８日は官公庁などで”仕事納め”（テレビ新広島） - Yahoo!ニュース</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LdXVvSWxaN3RKQjhkTFNCOUZGMDAtVzFlZERxSFFOVW9wYzdpR3d0OFZpYnQ1ajJFcnloNXJNeW5KNmlsM2xBUVoxN2F4M3dYNHFkREhLWkRQUQ?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">【火事】広島県坂町で民家全焼、1人重傷 - 中国新聞デジタル</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBveVBVSjdXOXRnLW04NzdWVWMxTlJDNlp6OFl4VzFONGJkSTZ4b052VjQyMktEeW1zQ0tnUXQ1dm40OFBQc005RU1CMVVMdlR5U3ZsSGVqSVZQQQ?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">「献血は未来の自分への預金」 元フジアナ笠井信輔さん、広島市中区で血液がんの経験語る - 中国新聞デジタル</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pTFVmLW1TUkJWcFRSVGdyYUQ5UjFpbzZJT09RWE1KdVlhYzRlN2g0bmtZTHhWZXd5STBLZElYcHFtN1BBTGpVTlBZdi1pVkkxZkNxeU9BbGN4RF9ybWdF?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">JR西日本 広島と山口の在来線 運転再開 一部区間で大幅な遅れ - NHKニュース</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5QNHhub3VQdElvSGJDazExT3pRbEJxaFFOaVVVRm9BUm03Z0tyeENWcmdjYmtXZVp0dlJpNFFUSURtcTMxY2tRY2RoSUdjX0JXbTRxUDc4WFRlUkxuVDIwMGdacjFHOHUzMThMakpzUDU4VUxDQkJ2V191OXc5VDg?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">山口・広島エリアで在来線の一部が一時運転見合わせ（yab山口朝日放送） - Yahoo!ニュース</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBUN0Q5ZEFvWlcyOEJhY0ZtTDgtR0k2X2NZbUdKdEp3RENsNDl1ck1kajZxQTcxZ2V1anZMcXFOMWxWMXNjNUFiMTk0UmVSai1KbGtseVJSNWl6ejBQelpnckJvSkQxRnBabnF3alhR?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">【速報】広島・山口県のJR在来線 運行管理システムにトラブル 広範囲で一時運転見合わせ 午前8時45分に再開 - au Webポータル</a></li>
 </ul>
 </details>
 <details><summary>💰 経済・ビジネス</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608022?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">食品値上げ 来年1-4月に4919品目</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607919?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">LNG船の国内建造再開へ 国が支援</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607929?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">麻生コンクリ 福岡市が排除措置</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607999?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">コミケに長蛇の列 45万人来場想定</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607968?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">宇宙での建築事業始動 竹中工務店</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608117?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">米当局 ドア巡りテスラ車調査拡大</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608093?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">ワタミへのTOBが成立 上場廃止へ</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608077?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">みずほ銀 ネットバンク年明け休止</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608089?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">不正生コン マンション40件で使用</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608074?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">なぜ円安は続く 日本経済の現状</a></li>
 </ul>
 </details>
 <details><summary>💻 テクノロジー</summary><ul style="list-style-type: none; padding: 0;">
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608141?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">「Gemini」2モデルのコード流出</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608132?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">世論ゆがめる? スマホ農場の実態</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608122?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">AI時代のサイバー攻撃 どう備える</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608102?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">小学館 約228万人分情報漏えいか</a></li>
 <li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608010?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">マイナポータル1/4朝まで全て停止</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608007?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">サイバー攻撃で漏洩 今年8.7億件</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608004?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">古いiOSを狙う攻撃 広がる背景</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607959?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">政府 資料や個人情報6万件流出か</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6607953?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">AI性暴力 18歳未満時に3.7%被害</a></li>
 </ul>
 </details>
 <details><summary>🚨 国内・社会</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608020?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">キューバ邦人約40人 全員安全確認</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608015?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">高市首相 つかの間の冬休みに入る</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608016?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">元日から寒波襲来 厳しい寒さ続く</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608002?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">防衛相 Xで訓示投稿「深く反省」</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608008?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">閣僚2人目辞任 高市政権に打撃</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6604907?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">地震情報</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608142?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">都心 67年ぶり年越しに本降り雨か</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608048?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">江東恒死刑囚が死亡 慢性心不全</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608065?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">キューバ 緊張緩和重要と茂木外相</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608099?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">外務省 キューバ危険情報引き上げ</a></li>
 </ul>
 </details>
 
 ---
-<p style="text-align: right; color: #888; font-size: 0.8em;">Updated: 13:03</p>
+<p style="text-align: right; color: #888; font-size: 0.8em;">Updated: 11:19</p>
