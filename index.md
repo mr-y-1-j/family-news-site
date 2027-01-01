@@ -1,8 +1,8 @@
-# 🏡 Family Portal 12/31
+# 🏡 Family Portal 01/01
 
 <div style="display: flex; gap: 10px; font-weight: bold; background: #f0f0f0; padding: 10px; border-radius: 5px;">
-  <span>⛅ 広島: 雨</span>
-  <span>📈 日経: 61,060円 | USD: 162.36円</span>
+  <span>⛅ 広島: 雪</span>
+  <span>📈 日経: 61,060円 | USD: 162.75円</span>
 </div>
 
 
@@ -50,15 +50,15 @@ function drawOmikuji() {
       <text x="50" y="85" font-size="10" text-anchor="middle" font-weight="bold">6</text>
       <text x="20" y="54" font-size="10" text-anchor="middle" font-weight="bold">9</text>
       
-      <line x1="50" y1="50" x2="50" y2="25" stroke="#e74c3c" stroke-width="4" stroke-linecap="round" transform="rotate(212.5 50 50)" />
-      <line x1="50" y1="50" x2="50" y2="15" stroke="#2c3e50" stroke-width="2" stroke-linecap="round" transform="rotate(30 50 50)" />
+      <line x1="50" y1="50" x2="50" y2="25" stroke="#e74c3c" stroke-width="4" stroke-linecap="round" transform="rotate(17.5 50 50)" />
+      <line x1="50" y1="50" x2="50" y2="15" stroke="#2c3e50" stroke-width="2" stroke-linecap="round" transform="rotate(210 50 50)" />
       <circle cx="50" cy="50" r="3" fill="#333" />
     </svg>
     
       <br><br>
       <details>
         <summary style="cursor: pointer; background: #1abc9c; color: white; padding: 8px 15px; border-radius: 20px; display: inline-block;">こたえをみる</summary>
-        <p style="font-size: 24px; font-weight: bold; color: #2c3e50; margin-top: 10px;">7じ 5ふん</p>
+        <p style="font-size: 24px; font-weight: bold; color: #2c3e50; margin-top: 10px;">12じ 35ふん</p>
       </details>
     </div>
     </div>
@@ -69,19 +69,19 @@ function drawOmikuji() {
 
 ## 📰 詳しく見る
 <details><summary>🍁 広島のニュース</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE44MzVTdFI1SWV3ODUtSFlNenpRMl9lRk8yZ1VNTWlCeHpVWFc2emtDUkhvNE9sTkJGYlVoR1UybmFoU1RnQ0M3emJqSll0dEgyc2tTS091OHRJZw?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">【火事】広島市安芸区で民家火災、母子が負傷 - 中国新聞デジタル</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DQ1hBOUdnMEN1bEdGXzlsdjNnWFNPOW5UWEpVZndrcDRpdWV2Yjh0eGZLZE4zM2lQdWxkck81a0htZU9COHJ4aEY3QjN0Tkx2?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島のカキ大量死 水質改善影響か - Yahoo!ニュース</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9iNklVWTNySVBrTThyeTlxZENBeWRWLTJvekVmTzdnSkFlZmVmOTJySUowdDhrc3VyM0dPZXM5VFE2dEg0a1J4dzN6MTJmRS10SlhXcTEyZzNYMVlNanVGaEtSekdBT0xyNlV6VUJ1aWFmODBNbzZzamRqRFRpbk0?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">福島・尚志、31日に広島・如水館と初戦 全国高校サッカー選手権（福島民友新聞） - Yahoo!ニュース</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1xR25WZlpyb3hnSFV6dnhCZ1o4djZPVXRycVBUbktrTW8yU1hJNUUyVlhXQ0J2bjExN3E0ZThSWDNWX3Y3bml1VjFLWG1HaUhJd3RvZ2hGSFNnbXJRRFZwQlRZeTY3WVhsMzd1OXJKX0g3LXRVYVRZTC1DaElETDg?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島市で民家火災、80代女性が2階から飛び降りて避難し骨折（中国新聞デジタル） - Yahoo!ニュース</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFByczZ5MjYzN0Q0TEwxeGZXRnNEc2ZsUzRQUGh0TFlsVUY4cUM4Um56YmJCa3pQZW1kUUhDTnprSWNaLWk2ajJVNkxYWVczX193YnVPMG9nWFk3dw?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島や山口のJR在来線、運行再開 列車に遅れや運休 - 中国新聞デジタル</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2ZndZS2VrUmo3SURFZEpYY25Zc3hReHVkUWJ3bHJEbmxibTFzaThqRmR3REVpRzdJbTZiQWFwYjNlZzRLNWRxT0VLMnBITUd2YkpJQ09xTHdsQQ?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島広域公園に11億円で大型遊具やドッグラン、広島市が2029年春に - 中国新聞デジタル</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ibUlhU2FpZ0g1T3J2SWtIZkxISjZPbFMzYXNIWWR1QXFaSllpQVdqbFpsX3lqanhUbnppbGFEWjZTVW9kOVdLci0tTTFnUzBVVzVIQnFTSHZhQQ?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島県議選に元国会議員続々名乗り、3人立候補は異例 現職に警戒感広がる - 中国新聞デジタル</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vdUItdEtscEpOMmZfay15MFFIYnhqNzR4TWlDZDl3bGx3WUFxU3d2ZVBfbDJyNnBnc18yeFF6cUxQZjA2b1BaQlkxUW9OSEZZQjV2aTBLaGlCQQ?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">「花が輪になる 輪が花になる」 50回迎える広島のフラワーフェスティバル テーマ曲「花ぐるま」を当時、フラワー歌手として初披露した歌手の芹洋子さん出演へ - 中国新聞デジタル</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFA3c2lzbTE3allITEZ3OUFwM2FWQnJReFR1RXo3VUFpb21sSzRkM3VXQ1lZLU1NQlpnYkhHRlZnbVE5Vl9WNUdxMU03R09nYy1XNmthZFVOcGp1NXlfOEZrbXFXRGVlcGNMVy12a2tn?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島23歳FW鈴木章斗、幸せショットとともに結婚報告「妻とは高校生の時に出会い…」 - ゲキサカ</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5rTmxDQ29JcHRGTVJzemRVSXFQbVZhTEpkOG9BLVhLTk1NMFpIQVh2SXhtdkdQZEJjTWhVbXZQbHpXR0xEUndPb3UzZmNrbWREQUFpUndaNFNhaHVkVTVHTkwwd2txZFlRWWhZYXdHNnEwWWJvekhFNkNGTkhXaXc?oc=5" target="_blank" style="text-decoration: none; color: #0366d6;">広島のエースFW鈴木章斗が結婚を報告…「これからも2人で、末長く幸せな家庭を作っていきます」（サッカーキング） - Yahoo!ニュース</a></li>
 </ul>
 </details>
 <details><summary>💰 経済・ビジネス</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608178?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">年末終値6万1060円 年1万円超上昇</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608203?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">住宅ローン10年固定 3行金利下げ</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608224?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">三井住友FG 印大手銀の買収発表</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608210?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">日本郵政 楽天G株で718億円損失</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608238?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">「逆輸入車」が過去最多 品質向上</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608376?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">元日大雪予報 鉄道フライト情報</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608418?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">年賀状の元日配達 3億通下回る</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608413?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">こどもNISAスタート 年間60万円</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608406?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">郵便料金値上げ方針 はがき120円</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608291?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">中国車を2042年まで販売禁止 米国</a></li>
 </ul>
 </details>
 <details><summary>💻 テクノロジー</summary><ul style="list-style-type: none; padding: 0;">
@@ -93,13 +93,13 @@ function drawOmikuji() {
 </ul>
 </details>
 <details><summary>🚨 国内・社会</summary><ul style="list-style-type: none; padding: 0;">
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608148?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">原発30km圏の全半壊1.4万件 能登</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608252?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">あす東北や北陸は大雪予報 警戒を</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608273?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">初日の出は見られる? 元日の天気</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608239?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">同性婚訴訟原告ら8年にわたる思い</a></li>
-<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608265?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">浸水想定区域図に誤り 読売調査</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608399?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">三が日 北海道～北陸で大雪の恐れ</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608423?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">能登地震3年 あなたの感じたこと</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608400?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">逮捕の陸自OB 50人をグループ化</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608397?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">天皇陛下 希望を持って歩める年に</a></li>
+<li style="margin-bottom: 8px; border-bottom: 1px dashed #ddd; padding-bottom: 4px;">📰 <a href="https://news.yahoo.co.jp/pickup/6608389?source=rss" target="_blank" style="text-decoration: none; color: #0366d6;">首相が年頭所感 不安を希望に変え</a></li>
 </ul>
 </details>
 
 ---
-<p style="text-align: right; color: #888; font-size: 0.8em;">Updated: 11:00</p>
+<p style="text-align: right; color: #888; font-size: 0.8em;">Updated: 11:18</p>
